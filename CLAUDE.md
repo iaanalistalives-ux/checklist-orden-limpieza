@@ -33,3 +33,6 @@ Entra por link directo, así que no queda en el registro de entradas del portal.
 - `index.html` trae en el código, como respaldo, una lista con nombres de 2 auditores (dato personal en un repo público); conviene quitarla y que la lista salga solo de la base.
 - El dashboard tiene preparada una "copia estática" para revisión externa (variables `DATOS_EMBEBIDOS`, hoy vacías); la herramienta que la rellena no está en este repo.
 - No se pudo confirmar desde el código propio qué datos entrega el dashboard al bloque de Excel.
+
+## Botones por persona (desde el 02/12/2026)
+Bloque `lives-botones` (id `lsBotJs`) en `dashboard.html`; cada pantalla declara sus botones en `window.LS_BOT`. Códigos `CHK-` en `registra_herramientas` (modo `boton`); quién los tiene, en `bot_permisos`; puerta `bot_api`. Se manejan en el Administrador de usuarios. Mientras `libre_hoy` sea verdadero solo anotan el uso, no bloquean. Es candado de pantalla: lo que guarda conserva además su permiso. Si se cambia el texto, id u `onclick` de un botón, revisar su selector.
